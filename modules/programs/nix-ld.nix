@@ -2,8 +2,8 @@
 {
   programs.nix-ld = {
     enable = true;
-    libraries = [
-      pkgs.stdenv.cc.cc.lib
+    libraries = with pkgs; [
+      stdenv.cc.cc.lib
     ];
   };
 }

@@ -11,6 +11,7 @@
     btop
     decibels
     # delfin (jellyfin client)
+    dinox
     # easytag
     easyeffects
     fastfetch
