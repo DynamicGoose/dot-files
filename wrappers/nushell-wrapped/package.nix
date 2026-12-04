@@ -13,8 +13,6 @@ inputs.wrapper-modules.wrappers.nushell.wrap {
   runtimePkgs = [
     starship-wrapped
     pkgs.zoxide
-    pkgs.carapace
-    pkgs.fish
   ];
   "env.nu".content = "";
   "config.nu".content = ''
@@ -82,6 +80,18 @@ inputs.wrapper-modules.wrappers.nushell.wrap {
     $env.config.ls.use_ls_colors = true
     $env.config.use_ansi_coloring = true
     $env.config.table.mode = 'single'
+    $env.config.keybindings ++= [
+      {
+        name: zi
+        modifier: control
+        keycode: char_f
+        mode: emacs
+        event: {
+          send: executehostcommand
+          cmd: zi
+        }
+      }
+    ]
     $env.config = {
       show_banner: false,
       completions: {
@@ -97,18 +107,6 @@ inputs.wrapper-modules.wrappers.nushell.wrap {
           completer: $carapace_completer
         }
       }
-      keybindings: [
-        {
-          name: interactive_cd
-          modifier: control
-          keycode: char_f
-          mode: emacs
-          event: {
-            send: executehostcommand
-            cmd: zi
-          }
-        }
-      ]
     } 
     $env.PATH = ($env.PATH | 
     split row (char esep) |

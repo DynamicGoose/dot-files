@@ -1,25 +1,23 @@
 {
   lib,
-  pkgs,
   appimageTools,
   fetchurl,
 }:
 let
   pname = "dinox";
   version = "2.4.8";
-  desktopFile = pkgs.copyPathToStore ./dinox.desktop;
-in
-appimageTools.wrapType2 {
-  inherit pname version;
-
   src = fetchurl {
     url = "https://git.dinox.im/dinoxim/dinox/releases/download/v${version}/DinoX-2.4.8-x86_64.AppImage";
     hash = "sha256-ZzL5u/0glRj0vxBucA7p2aCiPjWAa49rRCHTwwG+/n4=";
   };
+  contents = appimageTools.extract { inherit pname version src; };
+in
+appimageTools.wrapType2 {
+  inherit pname version src;
 
   extraInstallCommands = ''
     mkdir -p $out/share/applications/
-    cp ${desktopFile} $out/share/applications/dinox.desktop
+    cp ${contents}/im.dinox.dinox.desktop $out/share/applications/dinox.desktop
   '';
 
   meta = {

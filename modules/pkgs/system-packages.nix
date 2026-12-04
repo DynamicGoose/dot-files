@@ -18,7 +18,7 @@
     # fluxer
     # freecad
     gamemode
-    gajim
+    # gajim
     gedit
     gimp3-with-plugins
     git
