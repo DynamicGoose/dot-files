@@ -19,7 +19,7 @@
       flake = false;
     };
 
-    robotnix.url = "github:autra/robotnix/update_lineage";
+    robotnix.url = "github:dynamicgoose/robotnix/lineage";
   };
 
   outputs =

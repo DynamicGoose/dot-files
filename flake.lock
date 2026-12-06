@@ -286,16 +286,16 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1781461924,
-        "narHash": "sha256-SvXKvEIAhs2fSenivvMGySWMBe0JAaV+Arb31iecMqI=",
-        "owner": "autra",
+        "lastModified": 1796579644,
+        "narHash": "sha256-F3IMUOY28eOJS2RcrqQeYodSF7+KuWgoOBRlpQtD68g=",
+        "owner": "dynamicgoose",
         "repo": "robotnix",
-        "rev": "0e5d81d47974b70a8716c0ae3f8dca20ebada38f",
+        "rev": "71712689f2aafdd6eebfdeafa30bf1e0650a53bd",
         "type": "github"
       },
       "original": {
-        "owner": "autra",
-        "ref": "update_lineage",
+        "owner": "dynamicgoose",
+        "ref": "lineage",
         "repo": "robotnix",
         "type": "github"
       }
