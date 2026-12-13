@@ -24,6 +24,7 @@
     git
     gitui
     gnome-maps
+    harper
     imv
     (inkscape-with-extensions.override {
       inkscapeExtensions = [ inkscape-extensions.textext ];

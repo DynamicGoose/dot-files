@@ -30,9 +30,16 @@ inputs.wrapper-modules.wrappers.helix.wrap {
     };
   };
   languages = {
-    language-server.tinymist = {
-      command = "tinymist";
-      config.exportPdf = "onSave";
+    language-server = {
+      tinymist = {
+        command = "tinymist";
+        config.exportPdf = "onSave";
+      };
+
+      harper-ls = {
+        command = "harper-ls";
+        args = [ "--stdio" ];
+      };
     };
 
     language = [
@@ -65,11 +72,22 @@ inputs.wrapper-modules.wrappers.helix.wrap {
       }
       {
         name = "typst";
-        language-servers = [ "tinymist" ];
+        language-servers = [
+          "tinymist"
+          "harper-ls"
+        ];
         auto-format = true;
         formatter = {
           command = "typstyle";
         };
+      }
+      {
+        name = "markdown";
+        language-servers = [
+          "marksman"
+          "markdown-oxide"
+          "harper-ls"
+        ];
       }
     ];
 
