@@ -5,10 +5,10 @@
 }:
 let
   pname = "dinox";
-  version = "2.4.8";
+  version = "2.4.9";
   src = fetchurl {
-    url = "https://git.dinox.im/dinoxim/dinox/releases/download/v${version}/DinoX-2.4.8-x86_64.AppImage";
-    hash = "sha256-ZzL5u/0glRj0vxBucA7p2aCiPjWAa49rRCHTwwG+/n4=";
+    url = "https://git.dinox.im/dinoxim/dinox/releases/download/v${version}/DinoX-${version}-x86_64.AppImage";
+    hash = "sha256-/39c7RALIPqx3NiypgfQinjnqagdsU8qF0HMRmB/g4U=";
   };
   contents = appimageTools.extract { inherit pname version src; };
 in
