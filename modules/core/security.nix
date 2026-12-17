@@ -52,7 +52,6 @@
     # apparmor
     apparmor = {
       enable = true;
-      includes = lib.mkForce { };
     };
   };
 }
