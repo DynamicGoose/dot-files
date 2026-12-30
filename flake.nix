@@ -10,7 +10,7 @@
     };
 
     goose-shell = {
-      url = "git+https://codeberg.org/DynamicGoose/goose-shell";
+      url = "git+ssh://git@codeberg.org/DynamicGoose/goose-shell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
